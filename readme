@@ -1,0 +1,15 @@
+to install package.json
+
+npm init -y
+
+npm install express sqlite3 express-session
+
+npm install
+
+node server.mjs
+
+Or edit package.json and add:
+"scripts": {
+  "start": "node server.mjs",
+  "dev": "node server.mjs"
+}
