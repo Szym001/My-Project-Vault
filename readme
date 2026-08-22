@@ -13,3 +13,5 @@ Or edit package.json and add:
   "start": "node server.mjs",
   "dev": "node server.mjs"
 }
+
+...
